@@ -33,7 +33,7 @@ while i<3:
     i += 1
 
 # chatbot using conditional statement :
-
+print(" Wellcome to mini chatbot ")
 bot_name="bob"
 print(f"hello my name is {bot_name}! , how can help u today? ")
 while True:
